@@ -1,5 +1,3 @@
-# Crodox
-
 ### Your codebase, without the noise.
 
 **Extract. Isolate. Ship.**
